@@ -1,0 +1,5 @@
+{
+  "name": "BIG BUS - College Bus Management",
+  "description": "A complete responsive Bus Management Website for college students, staff, bus drivers, and admin. The website includes login roles, bus tracking with map integration, fee management, and driver & bus details.",
+  "requestFramePermissions": []
+}
